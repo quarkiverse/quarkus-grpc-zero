@@ -6,7 +6,7 @@ This page shows how to replace `quarkus-grpc-codegen` with gRPC Zero in a Quarku
 
 == Prerequisites
 
-* JDK 17 or later
+* JDK 21 or later
 * Apache Maven {maven-version}
 * A Quarkus project using the gRPC extension
 
