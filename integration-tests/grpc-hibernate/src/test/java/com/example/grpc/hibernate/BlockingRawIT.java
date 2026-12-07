@@ -38,7 +38,7 @@ public class BlockingRawIT extends BlockingRawTestBase {
     @Override
     TestRaw getClient() {
         if (client == null) {
-            client = GrpcIntegrationTestHelper.createClient(9000, TestRawClient.class, MutinyTestRawGrpc::newMutinyStub);
+            client = GrpcIntegrationTestHelper.createClient(8081, TestRawClient.class, MutinyTestRawGrpc::newMutinyStub);
         }
         return client;
     }

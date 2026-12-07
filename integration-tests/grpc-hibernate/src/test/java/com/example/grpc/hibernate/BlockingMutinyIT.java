@@ -38,7 +38,7 @@ public class BlockingMutinyIT extends BlockingMutinyTestBase {
     @Override
     Test getClient() {
         if (client == null) {
-            client = GrpcIntegrationTestHelper.createClient(9000, TestClient.class, MutinyTestGrpc::newMutinyStub);
+            client = GrpcIntegrationTestHelper.createClient(8081, TestClient.class, MutinyTestGrpc::newMutinyStub);
         }
         return client;
     }
